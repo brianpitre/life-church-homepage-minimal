@@ -146,15 +146,15 @@
     "kb": 159
   },
   {
-    "file": "2026/11/Message-Loop.mp4",
-    "from": "https://thelifechurch.com/wp-content/uploads/2026/11/Message-Loop.mp4",
-    "kb": 2751
-  },
-  {
     "file": "2026/11/SOC-Promo-Hero-2.mp4",
     "from": "https://thelifechurch.com/wp-content/uploads/2026/11/SOC-Promo-Hero-2.mp4",
     "kb": 2093,
     "note": "re-encoded 960 px wide with no sound (the file on the site is 11 MB)"
+  },
+  {
+    "file": "2026/12/Message-Loop.mp4",
+    "from": "https://thelifechurch.com/wp-content/uploads/2026/12/Message-Loop.mp4",
+    "kb": 2758
   },
   {
     "file": "dc-metro/2023/04/051224-JB-03-1536x1536.jpg",
@@ -212,8 +212,8 @@
     "kb": 110
   },
   {
-    "file": "yt/s9nhAlhiTOo.jpg",
-    "from": "https://img.youtube.com/vi/s9nhAlhiTOo/maxresdefault.jpg",
-    "kb": 226
+    "file": "yt/c_p4NQ_KsCA.jpg",
+    "from": "https://img.youtube.com/vi/c_p4NQ_KsCA/maxresdefault.jpg",
+    "kb": 313
   }
 ]
